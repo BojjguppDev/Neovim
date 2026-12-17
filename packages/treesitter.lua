@@ -8,7 +8,6 @@ require("nvim-treesitter").install({
     "rust"
 })
 
--- Enable highlighting
 vim.api.nvim_create_autocmd("FileType", {
     pattern = {
         "cpp",
