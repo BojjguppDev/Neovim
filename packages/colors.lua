@@ -1,0 +1,9 @@
+require('lualine').setup({
+	options = {
+		theme = 'tokyonight',
+		component_separators = { left = "|", right = "|" },
+        section_separators = { left = "", right = "" },
+        globalstatus = true,
+	}
+})
+vim.cmd.colorscheme "tokyonight"

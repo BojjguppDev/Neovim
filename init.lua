@@ -1,0 +1,6 @@
+require('config.options')
+require('config.packages')
+require('config.keybinds')
+require('packages.colors')
+require('packages.telescope')
+require('packages.treesitter')
